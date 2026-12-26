@@ -2,7 +2,7 @@
 
 A 2D browser-based jetpack arena shooter built on HTML5 Canvas.
 
-- **Live Demo:** https://github.io
+- **Live Demo:**  https://anit-kumar-16.github.io/jetpack-arena-2d/
 
 ## How It Was Built
 All code in this repository was generated via AI prompting. Prompt direction, gameplay testing, bug reporting, and deployment were handled manually.
